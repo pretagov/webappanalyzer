@@ -2463,7 +2463,7 @@
   "Vite": {
     "cats": [
       19,
-      57
+      59
     ],
     "description": "Vite is a rapid development tool for modern web projects.",
     "dom": {
@@ -2487,7 +2487,8 @@
     "oss": true,
     "website": "https://vitejs.dev",
     "scriptSrc": [
-      "/build/assets/app\\.[0-9a-z]{8}\\.js"
+      "/build/assets/app\\.[0-9a-z]{8}\\.js",
+      "/assets/index-[\\w-]{8}\\.js(?:$|\\?)"
     ]
   },
   "VitePress": {

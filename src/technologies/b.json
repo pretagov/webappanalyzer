@@ -576,9 +576,20 @@
     ],
     "description": "Base44 is an AI-powered, no-code platform that lets users build functional web apps from natural language prompts instead of writing code.",
     "icon": "Base44.png",
+    "imgSrc": [
+      "//media\\.base44\\.com/"
+    ],
     "meta": {
       "apple-mobile-web-app-title": "base44"
     },
+    "pricing": [
+      "freemium",
+      "recurring"
+    ],
+    "saas": true,
+    "scripts": [
+      "base44_access_token"
+    ],
     "website": "https://base44.com/"
   },
   "BaseKit": {

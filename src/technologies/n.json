@@ -1582,7 +1582,11 @@
       "X-Fastcgi-Cache": ""
     },
     "icon": "Nginx.svg",
-    "website": "https://nginx.org/en"
+    "website": "https://nginx.org/en",
+    "_tests": [
+      {"site": "http://www.skiptoncharitablefoundation.co.uk/", "date": "20060721085820", "added": "2026-12-01", "confidence": 0, "should_not": ["Nginx"], "reason": "the 2006 site sent no Server header, so the archive's own 'server: nginx' on the replay read Nginx - in 2006 nginx was two years old and no UK charity ran it; prod read Nginx alone on 898 tried captures since 11-27 (samaritans 2000, thurrockcf 2001...), the fake Nginx eras of rule gap #1 (archive_spoke, approved 2026-11-26). On an archive replay (Memento-Datetime) only X-Archive-Orig-* are the site's headers"},
+      {"site": "https://fullfact.org/", "date": "20240102082519", "added": "2026-12-01", "matched": ["headers:Server"], "reason": "the site's own Server header, replayed as x-archive-orig-server: nginx/1.17.3 - still Nginx"}
+    ]
   },
   "Niagahoster": {
     "cats": [

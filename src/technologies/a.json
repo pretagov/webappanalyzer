@@ -5614,6 +5614,9 @@
     "cpe": "cpe:2.3:a:angular:angular:*:*:*:*:*:*:*:*",
     "description": "Angular is a TypeScript-based open-source web application framework led by the Angular Team at Google.",
     "dom": {
+      "[ngcspnonce]": {
+        "exists": ""
+      },
       "[ng-version]": {
         "attributes": {
           "ng-version": "^([\\d\\.]+)\\;version:\\1"

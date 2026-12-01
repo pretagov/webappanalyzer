@@ -1016,14 +1016,19 @@
     "scriptSrc": [
       "react(?:-with-addons)?[.-](\\d+(?:\\.\\d+)+)[^/]*\\.js\\;version:\\1",
       "/([\\d\\.]+)/react(?:\\.min)?\\.js\\;version:\\1",
-      "^react\\b.*\\.js"
+      "^react\\b.*\\.js",
+      "^(?:(?:https?:)?//{host})?/(?:[^:?#]*/)?static/js/main\\.[0-9a-f]{8}\\.(?:chunk\\.)?js(?:$|\\?)"
     ],
     "scripts": [
       "react\\.js"
     ],
     "website": "https://reactjs.org",
     "_tests": [
-      {"site": "https://bfi.org.uk/", "date": "2024-06-01", "added": "2026-10-09", "reason": "React still reads beside the backend detection; carries the 2026-10-09 React fix key (histories that read the React front end alone)"}
+      {"site": "https://bfi.org.uk/", "date": "2024-06-01", "added": "2026-10-09", "reason": "React still reads beside the backend detection; carries the 2026-10-09 React fix key (histories that read the React front end alone)"},
+      {"site": "https://al-madani.org/", "date": "20260814071714", "added": "2026-12-01", "matched": ["scriptSrc: ^(?:(?:https?:)?//"], "reason": "a Create React App build, /static/js/main.<8 hex>.js on the site's own host, into an empty #root: read Bootstrap only - a static JS app read as an unknown custom site (user 2026-12-01: static sites recognised apart from unknown ones)"},
+      {"site": "https://revelationtv.com/", "date": "20261007100702", "added": "2026-12-01", "matched": ["scriptSrc: ^(?:(?:https?:)?//"], "reason": "Create React App build /static/js/main.<8 hex>.js; read Bootstrap only"},
+      {"site": "https://www.glencarne.org.uk/", "date": "20250425190953", "added": "2026-12-01", "matched": ["scriptSrc: ^(?:(?:https?:)?//"], "reason": "CRA's older chunked build, /static/js/main.<8 hex>.chunk.js; read nothing"},
+      {"site": "https://www.aht.org.uk/lander", "date": "20240905192142", "added": "2026-12-01", "should_not": ["React"], "reason": "GoDaddy's parking lander loads its own CRA bundle from img1.wsimg.com/parking-lander/static/js/main.<hex>.js - on another host: no React reading on a parked charity domain (55 url-list hosts, most lapsed in 2026-10/11)"}
     ]
   },
   "React Bricks": {
@@ -2906,7 +2911,8 @@
   },
   "Replit": {
     "cats": [
-      47
+      51,
+      112
     ],
     "description": "Replit is a platform for creating and sharing software.",
     "headers": {
@@ -2918,6 +2924,11 @@
       "freemium",
       "low",
       "recurring"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "replit\\.com/public/js/replit-dev-banner",
+      "//i\\.replit\\.com/"
     ],
     "website": "https://replit.com"
   },

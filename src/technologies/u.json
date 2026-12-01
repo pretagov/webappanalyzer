@@ -479,7 +479,47 @@
       },
       {
         "imgSrc": "^/media/[0-9]{4,}/[^/]*(?:png|jpg|gif)",
-        "dom": "form[action*='.aspx'], a[href$='.aspx']"
+        "dom": {
+          "a[href$='.aspx']": {
+            "attributes": {
+              "href": "^(?:(?:https?:)?//{host}|(?!//))[^:?#]*\\.aspx$"
+            }
+          }
+        }
+      },
+      {
+        "imgSrc": "^(?:(?:https?:)?//[^/]+)?/(?:[^?#]*/)?media/(?-i:(?=[a-z]*[0-9])[0-9a-z]{8})/[^/?#]+\\.(?:jpe?g|png|gif|webp|svg|avif)",
+        "headers": {
+          "X-AspNet-Version": ""
+        }
+      },
+      {
+        "imgSrc": "^(?:(?:https?:)?//[^/]+)?/(?:[^?#]*/)?media/(?-i:(?=[a-z]*[0-9])[0-9a-z]{8})/[^/?#]+\\.(?:jpe?g|png|gif|webp|svg|avif)",
+        "headers": {
+          "X-Powered-By": "ASP\\.NET"
+        }
+      },
+      {
+        "imgSrc": "^(?:(?:https?:)?//[^/]+)?/(?:[^?#]*/)?media/(?-i:(?=[a-z]*[0-9])[0-9a-z]{8})/[^/?#]+\\.(?:jpe?g|png|gif|webp|svg|avif)",
+        "cookies": {
+          "ASP.NET_SessionId": ""
+        }
+      },
+      {
+        "imgSrc": "^(?:(?:https?:)?//[^/]+)?/(?:[^?#]*/)?media/(?-i:(?=[a-z]*[0-9])[0-9a-z]{8})/[^/?#]+\\.(?:jpe?g|png|gif|webp|svg|avif)",
+        "cookies": {
+          "\\.AspNetCore\\..+": ""
+        }
+      },
+      {
+        "imgSrc": "^/media/[0-9]{4,}/[^/]*(?:png|jpg|gif)",
+        "dom": {
+          "form[action*='.aspx']": {
+            "attributes": {
+              "action": "^(?:(?:https?:)?//{host}|(?!//))[^:?#]*\\.aspx"
+            }
+          }
+        }
       }
     ],
     "cats": [
@@ -753,6 +793,8 @@
       {"site": "https://ciltuk.org.uk/", "date": "20261012024235", "added": "2026-10-28", "confidence": 40, "reason": "headless Umbraco (cms.ciltuk.org.uk backoffice, Delivery API) behind The MTM Agency's Vue front end: its media served from Cloudinary as .../cilt//media/1zlfwj2w/cilt-title.svg - Umbraco's media id behind another host, a candidate (40: hotlinked images and folder words like 'migrated' measured on the url list), promoted beside a confirmed Umbraco era. Read nothing: the history went Umbraco -> Unknown in 2026-10 (latest-unknown sus, big run 2026-10-24)"},
       {"site": "https://www.asdan.org.uk/", "date": "20261016184510", "added": "2026-11-26", "redo_when": "sus", "matched": ["scripts: /umbraco/surface/"], "reason": "Umbraco's SurfaceController route /umbraco/surface/... in an inline script (config.dhtmlxLearnerDetailsRowValidation); its images are plain /media/<8 chars>/ urls, only a candidate (40), so asdan read Bootstrap/Material Design Lite/Umbraco? from 2022-08 to live after 5 confirmed Umbraco readings 2021-22. Upstream looked for /umbraco/Surface/ (capital S) in links and form actions only"},
       {"site": "http://www.gem-a.com/", "date": "20151020064647", "added": "2026-11-26", "redo_when": "sus", "matched": ["all:Umbraco&"], "reason": "Umbraco 4-7's numbered /media/<id>/ images with ASP.NET (X-Powered-By, .aspx links) and no other Umbraco marker; the loose media rule alone is a candidate, so with no confirmed neighbour gem-a read Unknown 2008-16"},
+      {"site": "http://www.trinitylaban.ac.uk/blackheath-halls", "date": "20141101015126", "added": "2026-12-01", "should_not": ["Umbraco"], "reason": "a Drupal 7 page (Apache/PHP) still serving media kept from its Umbraco site (/media/1185073/...); the all-set took its .aspx link as the ASP.NET signal, but the link is another site's, a QAA report on qaa.ac.uk - Drupal/Umbraco combo and blip (sus 2026-11-29). An .aspx link or form counts only on the site's own host (user 2026-12-01)"},
+      {"site": "https://www.unipol.org.uk/", "date": "20241106182348", "added": "2026-12-01", "matched": ["all:Umbraco&"], "reason": "Umbraco 9+ on ASP.NET Core: its plain /media/<8 chars>/ images are a candidate (bare 8-char folders are also English words) and ASP.NET Core sends no X-Powered-By - only its own cookie, .AspNetCore.Mvc.CookieTempDataProvider (and Azure's ARRAffinity, not counted: Azure hosts PHP too). Read Azure/Umbraco? - an Umbraco 8+ site with no ASP.NET header could never be confirmed (user 2026-12-01: find Umbraco 8+'s clues)"},
       {"site": "http://www.eacts.org/", "date": "20160903091021", "added": "2026-11-26", "redo_when": "sus", "matched": ["all:Umbraco&"], "reason": "numbered /media/<id>/ images with X-AspNet-Version and /search.aspx; read Unknown 2012-16"},
       {"site": "http://www.reprieve.org.uk/", "date": "20141207151816", "added": "2026-11-26", "should_not": ["Umbraco"], "reason": "Django with numbered /media/<id>/ images: no ASP.NET, so not Umbraco"},
       {"site": "http://www.fote.org.uk/", "date": "20061014222534", "added": "2026-11-26", "redo_when": "sus", "matched": ["link[href*='umbracoAutoForm.css']->exists"], "reason": "Umbraco's AutoForm stylesheet umbracoAutoForm.css (Umbraco 3/4 era); fote read Unknown/ASP.NET 2006-11 with numbered /media/ images only a candidate"},

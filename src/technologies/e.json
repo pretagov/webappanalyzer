@@ -1065,7 +1065,13 @@
       "https://app\\.multiscreenstore\\.com/script\\.js",
       "https://app\\.ecwid\\.com/script\\.js"
     ],
-    "website": "https://www.ecwid.com/"
+    "meta": {
+      "generator": "^ec-instant-site"
+    },
+    "website": "https://www.ecwid.com/",
+    "_tests": [
+      {"site": "https://jasnagoraresidentialcarehome.company.site/", "date": "20251110035909", "added": "2026-12-01", "matched": ["meta:generator"], "reason": "an Ecwid Instant Site (a <name>.company.site page), generator 'ec-instant-site'; read nothing (29 url-list pages, a latest-unknown 'WordPress' -> '' on the sus list)"}
+    ]
   },
   "EdgeCast": {
     "cats": [
@@ -2451,6 +2457,11 @@
     ],
     "cpe": "cpe:2.3:a:emberjs:ember.js:*:*:*:*:*:*:*:*",
     "description": "Ember.js is a comprehensive JavaScript framework that simplifies the development of modern web applications by providing a powerful CLI, a built-in router, and a fast rendering engine.",
+    "dom": {
+      "meta[name$='/config/environment']": {
+        "exists": ""
+      }
+    },
     "icon": "Ember.js.svg",
     "js": {
       "Ember": "",
@@ -2460,7 +2471,10 @@
     "scripts": [
       "@overview\\s+Ember -[\\s\\S]+@version\\s+(.+)\\;version:\\1"
     ],
-    "website": "https://emberjs.com"
+    "website": "https://emberjs.com",
+    "_tests": [
+      {"site": "https://www.zsea.org/", "date": "20261017054642", "added": "2026-12-01", "matched": ["meta[name$='/config/environment']"], "reason": "an Ember CLI app on S3: <meta name=\"zsea/config/environment\"> holding its EmberENV config, which Ember CLI writes into every app; read Amazon S3 Website Hosting only"}
+    ]
   },
   "emBlue": {
     "cats": [
