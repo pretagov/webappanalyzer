@@ -1065,13 +1065,7 @@
       "https://app\\.multiscreenstore\\.com/script\\.js",
       "https://app\\.ecwid\\.com/script\\.js"
     ],
-    "meta": {
-      "generator": "^ec-instant-site"
-    },
-    "website": "https://www.ecwid.com/",
-    "_tests": [
-      {"site": "https://jasnagoraresidentialcarehome.company.site/", "date": "20251110035909", "added": "2026-12-01", "matched": ["meta:generator"], "reason": "an Ecwid Instant Site (a <name>.company.site page), generator 'ec-instant-site'; read nothing (29 url-list pages, a latest-unknown 'WordPress' -> '' on the sus list)"}
-    ]
+    "website": "https://www.ecwid.com/"
   },
   "EdgeCast": {
     "cats": [
