@@ -2068,10 +2068,17 @@
     "description": "Edge Delivery Services in Adobe Experience Manager Sites as a Cloud Service, also know as Helix, Franklin, Next-Generation Composability is a fast and lightweight content management system from Adobe.",
     "icon": "Adobe Experience Platform.svg",
     "scriptSrc": [
-      "^.+/scripts/aem\\.js$",
-      "^.+/scripts/lib-franklin\\.js$"
+      "/scripts/aem\\.js$",
+      "/scripts/lib-franklin\\.js$"
     ],
-    "website": "https://www.aem.live"
+    "pricing": [
+      "poa"
+    ],
+    "saas": true,
+    "website": "https://www.aem.live",
+    "_tests": [
+      {"site": "https://www.rsmuk.com/", "date": "20251110020120", "added": "2026-12-06", "matched": ["scriptSrc"], "should_not": ["Sitecore"], "reason": "RSM UK (Sitecore before): <script src=\"/scripts/aem.js\" type=\"module\">, images ./media_<hash>.jpg?width=750&format=jpg&optimize=medium; read nothing - '^.+/scripts/' needs a character before the root-relative src (a latest-unknown 'Sitecore' -> '' on the 2026-12-01 sus list; the only aem.js host in the url list)"}
+    ]
   },
   "Adobe Experience Manager Franklin": {
     "cats": [
@@ -2087,7 +2094,7 @@
       "hlx.RUM_MANUAL_ENHANCE": ""
     },
     "scriptSrc": [
-      "^.+/scripts/lib-franklin\\.js$"
+      "/scripts/lib-franklin\\.js$"
     ],
     "website": "https://www.hlx.live"
   },
