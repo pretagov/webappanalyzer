@@ -5150,6 +5150,7 @@
     "website": "https://www.rocketspark.com"
   },
   "RockRMS": {
+    "oss": true,
     "cats": [
       1,
       11,
