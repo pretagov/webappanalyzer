@@ -1237,6 +1237,7 @@
     "meta": {
       "generator": "^Ghost(?:\\s([\\d.]+))?$\\;version:\\1"
     },
+    "oss": true,
     "website": "https://ghost.org"
   },
   "Gigalixir": {
