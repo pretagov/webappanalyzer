@@ -4173,7 +4173,7 @@
       "X-Generator": "^Drupal(?:\\s([\\d.]+))?\\;version:\\1"
     },
     "html": [
-      "<(?:link|style|script|img)[^>]+\"/sites/[a-z0-9._-]+/(?:themes|modules|files)/"
+      "<(?:link|style|script|img)[^>]+\"/sites/(?:[a-z0-9._-]+/(?:modules|files)|(?:all|default|[a-z0-9_-]+\\.[a-z0-9._-]+)/themes)/"
     ],
     "icon": "Drupal.svg",
     "implies": [

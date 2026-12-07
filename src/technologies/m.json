@@ -7078,9 +7078,6 @@
     ],
     "cpe": "cpe:2.3:a:blueriver:muracms:*:*:*:*:*:*:*:*",
     "description": "Mura CMS is the cloud-based, API driven, content management platform.",
-    "excludes": [
-      "Drupal"
-    ],
     "icon": "Mura CMS.svg",
     "implies": [
       "Adobe ColdFusion"
