@@ -951,11 +951,11 @@
       "?? https://www.ontheedge.org/media/max_scale/rc/TEDROMeg//media/sanity/02/e1/ce92b759ab3d43405c1b47ff527b224b2efb-1078x630.jpg"
     ],
     "imgSrc": [
-      "cdn\\.sanity\\.io",
+      "//cdn\\.sanity\\.io/",
       "sanity.*/[a-z0-9]{24,40}-\\d{3,5}x\\d{3,5}\\."
     ],
     "dom": {
-      "img[src*='cdn.sanity.io'],img[srcset*='cdn.sanity.io'],video[src*='cdn.sanity.io'],source[src*='cdn.sanity.io'],source[srcset*='cdn.sanity.io'],track[src*='cdn.sanity.io']": {
+      "img[src*='//cdn.sanity.io/'],img[srcset*='//cdn.sanity.io/'],video[src*='//cdn.sanity.io/'],source[src*='//cdn.sanity.io/'],source[srcset*='//cdn.sanity.io/'],track[src*='//cdn.sanity.io/']": {
         "attributes": {
           "src": "",
           "srcset": ""
@@ -963,7 +963,7 @@
       }
     },
     "scriptSrc": [
-      "cdn\\.sanity\\.io"
+      "//cdn\\.sanity\\.io/"
     ]
   },
   "SAP": {

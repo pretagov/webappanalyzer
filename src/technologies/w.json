@@ -3625,7 +3625,7 @@
       "PHP"
     ],
     "scriptSrc": [
-      "WCF\\..*\\.js"
+      "/WCF\\.[\\w.]*\\.js"
     ],
     "website": "https://www.woltlab.com",
     "pricing": [
