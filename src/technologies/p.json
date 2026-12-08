@@ -7399,6 +7399,9 @@
     "scriptSrc": [
       "\\.prismic\\.io/"
     ],
+    "scripts": [
+      "(?:\\\\?\"|%22)slices(?:\\\\?\"|%22)(?::|%3A)(?:\\[|%5B)\\;confidence:30"
+    ],
     "website": "https://prismic.io",
     "xhr": [
       "\\.cdn\\.prismic\\.io"
