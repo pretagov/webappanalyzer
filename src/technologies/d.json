@@ -2382,6 +2382,9 @@
     "imgSrc": [
       "directus\\.app",
       "^https?://[^/]+(?:/data)?/assets/[\\da-z]{8}-[\\da-z]{4}-[\\da-z]{4}-[\\da-z]{4}-[\\da-z]{12}(?:\\?.*)?$"
+    ],
+    "_tests": [
+      {"site": "https://www.emma.cam.ac.uk/", "date": "20261209184526", "added": "2026-12-10", "matched": ["imgSrc: ^https?://[^/]+(?:/data)?/assets/"], "reason": "its Directus assets show only inside Next.js image-proxy urls, /_next/image?url=https%3A%2F%2Fdirectus.emma.cam.ac.uk%2Fassets%2F<uuid>; read Next.js/Headless until the proxy's own image was collected (user 2026-12-10)"}
     ]
   },
   "Direktonline": {

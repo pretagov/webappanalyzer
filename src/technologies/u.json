@@ -460,25 +460,25 @@
   "Umbraco": {
     "all": [
       {
-        "imgSrc": "^/media/[0-9]{4,}/[^/]*(?:png|jpg|gif)",
+        "imgSrc": "^/media/[0-9]{4,}/[^/]*(?:png|jpe?g|gif|webp|svg|avif)",
         "headers": {
           "X-AspNet-Version": ""
         }
       },
       {
-        "imgSrc": "^/media/[0-9]{4,}/[^/]*(?:png|jpg|gif)",
+        "imgSrc": "^/media/[0-9]{4,}/[^/]*(?:png|jpe?g|gif|webp|svg|avif)",
         "headers": {
           "X-Powered-By": "ASP\\.NET"
         }
       },
       {
-        "imgSrc": "^/media/[0-9]{4,}/[^/]*(?:png|jpg|gif)",
+        "imgSrc": "^/media/[0-9]{4,}/[^/]*(?:png|jpe?g|gif|webp|svg|avif)",
         "cookies": {
           "ASP.NET_SessionId": ""
         }
       },
       {
-        "imgSrc": "^/media/[0-9]{4,}/[^/]*(?:png|jpg|gif)",
+        "imgSrc": "^/media/[0-9]{4,}/[^/]*(?:png|jpe?g|gif|webp|svg|avif)",
         "dom": {
           "a[href$='.aspx']": {
             "attributes": {
@@ -512,7 +512,7 @@
         }
       },
       {
-        "imgSrc": "^/media/[0-9]{4,}/[^/]*(?:png|jpg|gif)",
+        "imgSrc": "^/media/[0-9]{4,}/[^/]*(?:png|jpe?g|gif|webp|svg|avif)",
         "dom": {
           "form[action*='.aspx']": {
             "attributes": {
@@ -573,6 +573,11 @@
           "value": "UmbracoMembers\\.Auth0"
         }
       },
+      "link[href*='rte.css'], link[href*='RTE.css']": {
+        "attributes": {
+          "href": "^(?:(?:https?:)?//{domain})?/css/rte\\.css(?:[?#]|$)\\;confidence:40"
+        }
+      },
       ".umb-grid": {
         "exists": "\\;confidence:30"
       },
@@ -628,9 +633,9 @@
       "/media/.*rxy=[0-9.]+,[0-9.]",
       "/media/[0-9]{4,7}/[^/?]+\\.[a-z]+\\?(?:[^#]*&(?:amp;)?)?(?:width|height|center|anchor)=\\;confidence:60",
       "/media/[0-9a-z]{8}/[^/?]+\\.[a-z]+\\?(?:[^#]*&(?:amp;)?)?(?:width|height|center|anchor)=",
-      "^(?:(?:https?:)?//[^/]+)?/media/[0-9]{7}/[^/]*(?:png|jpg|gif)\\;confidence:50",
-      "^(?:(?:https?:)?//[^/]+)?/media/[0-9a-z]{8}/[^/]*(?:png|jpg|gif)\\;confidence:40",
-      "^(?:(?:https?:)?//[^/]+)?/media/[0-9]{4,}/[^/]*(?:png|jpg|gif)\\;confidence:30",
+      "^(?:(?:https?:)?//(?:[^/]+\\.(?:azurewebsites\\.net|azureedge\\.net|azurefd\\.net|blob\\.core\\.windows\\.net|umbraco\\.io|s3\\.amazonaws\\.com)|localhost(?::\\d+)?|{domain}))?/media/[0-9]{7}/[^/]*(?:png|jpe?g|gif|webp|svg|avif)\\;confidence:50",
+      "^(?:(?:https?:)?//(?:[^/]+\\.(?:azurewebsites\\.net|azureedge\\.net|azurefd\\.net|blob\\.core\\.windows\\.net|umbraco\\.io|s3\\.amazonaws\\.com)|localhost(?::\\d+)?|{domain}))?/media/[0-9a-z]{8}/[^/]*(?:png|jpg|gif)\\;confidence:40",
+      "^(?:(?:https?:)?//(?:[^/]+\\.(?:azurewebsites\\.net|azureedge\\.net|azurefd\\.net|blob\\.core\\.windows\\.net|umbraco\\.io|s3\\.amazonaws\\.com)|localhost(?::\\d+)?|{domain}))?/media/[0-9]{4,}/[^/]*(?:png|jpe?g|gif|webp|svg|avif)\\;confidence:30",
       "/media/[0-9a-z]*[a-z][0-9a-z]*/[^/?]+\\?(?:[^/]*[&;])?v=[0-9a-f]{15}(?:&|$)\\;confidence:75",
       "/media/[0-9a-z]{8}/[^/?]+\\?(?:[^/]*[&;])?cc=[0-9.]+,[0-9.]+,[0-9.]+,[0-9.]+\\;confidence:75",
       "^(?:https?:)?//[^/]+/(?:[^?#]*/)?media/(?-i:(?=[a-z]*[0-9])[0-9a-z]{8})/[^/?#]+\\.(?:jpe?g|png|gif|webp|svg|avif)\\;confidence:40",
@@ -780,6 +785,10 @@
       "https://web.archive.org/web/20261011080234id_/https://swedishschool.org.uk/media/14tbbtkz/ssl_christina_cudsworth.jpeg?cc=0.24953020470546966,0,0,0&width=1040&height=1040&v=1dc906260cc51b0 (Umbraco 9+ crop coordinates cc=)"
     ],
     "_tests": [
+      {"site": "https://just-helping.org.uk/", "date": "20251125125612", "added": "2026-12-10", "confidence": 40, "matched": ["link[href*='rte.css'], link[href*='RTE.css']->href"], "reason": "/css/rte.css, the name Umbraco projects give the stylesheet their rich text editor data type loads from Umbraco's /css/ folder (Uintra's Umbraco.TinyMCE data type: stylesheets [/css/rte.css]); a naming habit, not a file Umbraco makes, so a candidate at 40 that a confirmed Umbraco neighbour promotes. Every one of the 11 url-list hosts loading it is Umbraco (just-helping and integrityaction checked live: /umbraco answers the backoffice, 2026-12-10); on GitHub the 4 projects with a root /css/rte.css are Umbraco sites, other rte.css files sit under other paths (phpMyAdmin themes, TYPO3 /fileadmin/RTE.css). Read Azure 2025-26 (user 2026-12-10)"},
+      {"site": "https://www.integrityaction.org/", "date": "20251008221213", "added": "2026-12-10", "reason": "its icons are numbered Umbraco media drawn inside an inline svg, <use xlink:href=\"/media/4713/report.svg#icon\">, beside X-Powered-By ASP.NET: WAP now collects svg <use>/<image> files and the numbered /media/ rules take svg, webp, jpeg and avif as well as png/jpg/gif (user 2026-12-10: 'why would you not allow svg?'). Read Microsoft ASP.NET 2025-10..2026; the live site's /umbraco answers the Umbraco backoffice login (2026-12-10)"},
+      {"site": "http://www.flamingopool.co.uk/", "date": "20160315105542", "added": "2026-12-10", "confidence": 0, "reason": "a numbered /media/<id>/ image hot-linked from another site (www.troonfc.com/media/1030/1-facebook-logo.png) is that site's Umbraco, not this one's: the weak media rules count the site's own domain, its cloud storage (Azure, umbraco.io, S3) and localhost only (user 2026-12-10). Read Apache/PHP/Umbraco? 2016-18"},
+      {"site": "https://www.glastonburyabbey.com/", "date": "20191112175844", "added": "2026-12-10", "confidence": 0, "reason": "a listing badge from media.dayoutwiththekids.co.uk/media/32070/ (that site's Umbraco) read Apache/PHP/Umbraco? 2019-21 (user 2026-12-10)"},
       {"site": "https://www.begambleaware.org/", "date": "20200204190421", "added": "2026-12-09", "confidence": 50, "matched": ["scriptSrc: [?&]cdv="], "reason": "ClientDependency's cache-busting version as a 9-10 digit number (/assets/scripts/app/*.js?cdv=1823006654), Umbraco's default: begambleaware 2020 read nothing, the Unknown 0.9y between gambleaware's two Umbraco eras. In the url list 63 of the 64 hosts with a 9+ digit cdv that map to a history had Umbraco then (the 64th, bcfc.com's charity page, has no captures 2012-22; its homepage read Umbraco 2017-21)"},
       {"site": "https://www.irse.org/", "date": "20261130021910", "added": "2026-12-09", "confidence": 0, "reason": "DNN's ClientDependency versions are 1-4 digits (/js/dnn.js?cdv=1702; 5,585 DNN urls on /Portals/, /Resources/, /DesktopModules/): a short cdv must not read Umbraco"},
       {"site": "http://www.britishlegion.org.uk/", "date": "20090418041327", "added": "2026-11-27", "redo_when": "site", "matched": ["link[rel*='icon'][href^='/media/']->href"], "reason": "its shortcut icon is an Umbraco media item, /media/308/favicon.ico, on the layout confirmed Umbraco from 2010-12 and by X-Umbraco-Version from 2011 (IIS 6/ASP.NET throughout). Was the candidate row (2026-06-11): its numbered /media/ images and ASP.NET_SessionId now confirm it too"},

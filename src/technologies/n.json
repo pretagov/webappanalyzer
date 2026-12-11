@@ -1585,7 +1585,8 @@
     "website": "https://nginx.org/en",
     "_tests": [
       {"site": "http://www.skiptoncharitablefoundation.co.uk/", "date": "20060721085820", "added": "2026-12-01", "confidence": 0, "should_not": ["Nginx"], "reason": "the 2006 site sent no Server header, so the archive's own 'server: nginx' on the replay read Nginx - in 2006 nginx was two years old and no UK charity ran it; prod read Nginx alone on 898 tried captures since 11-27 (samaritans 2000, thurrockcf 2001...), the fake Nginx eras of rule gap #1 (archive_spoke, approved 2026-11-26). On an archive replay (Memento-Datetime) only X-Archive-Orig-* are the site's headers"},
-      {"site": "https://fullfact.org/", "date": "20240102082519", "added": "2026-12-01", "matched": ["headers:Server"], "reason": "the site's own Server header, replayed as x-archive-orig-server: nginx/1.17.3 - still Nginx"}
+      {"site": "https://fullfact.org/", "date": "20240102082519", "added": "2026-12-01", "matched": ["headers:Server"], "reason": "the site's own Server header, replayed as x-archive-orig-server: nginx/1.17.3 - still Nginx"},
+      {"site": "http://www.boltonhospice.org/", "date": "20040920205236", "added": "2026-12-09", "confidence": 0, "should_not": ["Nginx"], "reason": "the site's own server is Apache-AdvancedExtranetServer/2.0.47 with FrontPage; its stored history still read Nginx, though the 2026-12-01 row above made it due a check: the check compared only the CMS, and neither Nginx nor Apache is one, so it was kept. Dated 2026-12-09 so histories checked that way are checked again on the full reading (user 2026-12-11)"}
     ]
   },
   "Niagahoster": {
