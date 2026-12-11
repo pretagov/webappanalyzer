@@ -1817,6 +1817,7 @@
       1
     ],
     "description": "Terminalfour is a digital engagement and web content management platform for higher education.",
+    "dom": "[id^='d.en.'], [name^='d.en.']",
     "icon": "Terminalfour.svg",
     "imgSrc": [
       "terminalfour\\.net/",
@@ -1832,8 +1833,15 @@
       {"site": "https://www.scu.edu.au/", "date": "2023-06-01", "added": "2026-10-11", "reason": "local entry removed: upstream Terminalfour matches the same generator; its editingPage meta rule moved to t.json (scu.edu.au read TERMINALFOUR/Terminalfour).", "should_not": ["TERMINALFOUR"]},
       {"site": "https://www.derby.ac.uk/about/about-us-as-a-charity/", "date": "2023-04-04", "added": "2026-10-11", "reason": "style didn't change '' -> 'TERMINALFOUR'", "should_not": ["TERMINALFOUR"]},
       {"site": "http://www.adur-worthing.gov.uk/", "date": "20131002023135", "added": "2026-12-11", "reason": "media files named media,<id>,<language>: the site names no CMS and read Unknown; its ICT page lists TerminalFour (user 2026-12-11)", "matched": ["imgSrc: /media,"]},
-      {"site": "https://www.adur-worthing.gov.uk/", "date": "20181206131752", "added": "2026-12-11", "reason": "media files named media,<id>,<language>: the site names no CMS and read Unknown; its ICT page lists TerminalFour (user 2026-12-11)", "matched": ["imgSrc: /media,"]},
-      {"site": "https://www.adur-worthing.gov.uk/", "date": "20231108165919", "added": "2026-12-11", "reason": "media files named media,<id>,<language>: the site names no CMS and read Unknown; its ICT page lists TerminalFour (user 2026-12-11)", "matched": ["imgSrc: /media,"]}
+      {"site": "https://www.adur-worthing.gov.uk/", "date": "20231108165919", "added": "2026-12-11", "reason": "media files named media,<id>,<language>: the site names no CMS and read Unknown; its ICT page lists TerminalFour (user 2026-12-11)", "matched": ["imgSrc: /media,"]},
+      {"site": "https://www.adur-worthing.gov.uk/", "date": "20261204212025", "added": "2026-12-11", "reason": "content ids d.en.<id>: Aberdeen, Exeter, Manchester and St Andrews universities' live pages show no other marker (user 2026-12-11)", "matched": ["[id^='d.en.']"]},
+      {"site": "http://www.hope.ac.uk/", "date": "20120508085100", "added": "2026-12-11", "reason": "media files named media,<id>,<language>; capture date from the url list, not run yet (the archive refuses the Mac)", "matched": ["imgSrc: /media,"]},
+      {"site": "http://www.hope.ac.uk/", "date": "20180702150523", "added": "2026-12-11", "reason": "media files named media,<id>,<language>; capture date from the url list, not run yet (the archive refuses the Mac)", "matched": ["imgSrc: /media,"]},
+      {"site": "http://www.glyndwr.ac.uk/", "date": "20080915034104", "added": "2026-12-11", "reason": "media files named media,<id>,<language>; capture date from the url list, not run yet (the archive refuses the Mac)", "matched": ["imgSrc: /media,"]},
+      {"site": "http://www.glyndwr.ac.uk/", "date": "20130317004247", "added": "2026-12-11", "reason": "media files named media,<id>,<language>; capture date from the url list, not run yet (the archive refuses the Mac)", "matched": ["imgSrc: /media,"]},
+      {"site": "https://www.exeter.ac.uk/", "date": "2026-06-01", "added": "2026-12-11", "reason": "content ids d.en.<id>, on its live page 2026-12-11 with no other marker; DATE GUESSED, never run", "matched": ["[id^='d.en.']"]},
+      {"site": "https://www.abdn.ac.uk/", "date": "2026-06-01", "added": "2026-12-11", "reason": "content ids d.en.<id>, on its live page 2026-12-11 with no other marker; DATE GUESSED, never run", "matched": ["[id^='d.en.']"]},
+      {"site": "https://www.st-andrews.ac.uk/", "date": "2026-06-01", "added": "2026-12-11", "reason": "content ids d.en.<id>, on its live page 2026-12-11 with no other marker; DATE GUESSED, never run", "matched": ["[id^='d.en.']"]}
     ]
   },
   "Terminus": {
