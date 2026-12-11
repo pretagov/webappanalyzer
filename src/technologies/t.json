@@ -1819,7 +1819,8 @@
     "description": "Terminalfour is a digital engagement and web content management platform for higher education.",
     "icon": "Terminalfour.svg",
     "imgSrc": [
-      "terminalfour\\.net/"
+      "terminalfour\\.net/",
+      "/media,\\d+,\\w+\\.\\w+"
     ],
     "meta": {
       "editingPage": "terminalfour\\.net",
@@ -1829,7 +1830,10 @@
     "_tests": [
       {"site": "https://www.uow.edu.au/", "date": "2023-06-01", "added": "2026-10-11", "reason": "local entry removed: upstream Terminalfour matches the same generator; its editingPage meta rule moved to t.json (scu.edu.au read TERMINALFOUR/Terminalfour).", "should_not": ["TERMINALFOUR"]},
       {"site": "https://www.scu.edu.au/", "date": "2023-06-01", "added": "2026-10-11", "reason": "local entry removed: upstream Terminalfour matches the same generator; its editingPage meta rule moved to t.json (scu.edu.au read TERMINALFOUR/Terminalfour).", "should_not": ["TERMINALFOUR"]},
-      {"site": "https://www.derby.ac.uk/about/about-us-as-a-charity/", "date": "2023-04-04", "added": "2026-10-11", "reason": "style didn't change '' -> 'TERMINALFOUR'", "should_not": ["TERMINALFOUR"]}
+      {"site": "https://www.derby.ac.uk/about/about-us-as-a-charity/", "date": "2023-04-04", "added": "2026-10-11", "reason": "style didn't change '' -> 'TERMINALFOUR'", "should_not": ["TERMINALFOUR"]},
+      {"site": "http://www.adur-worthing.gov.uk/", "date": "20131002023135", "added": "2026-12-11", "reason": "media files named media,<id>,<language>: the site names no CMS and read Unknown; its ICT page lists TerminalFour (user 2026-12-11)", "matched": ["imgSrc: /media,"]},
+      {"site": "https://www.adur-worthing.gov.uk/", "date": "20181206131752", "added": "2026-12-11", "reason": "media files named media,<id>,<language>: the site names no CMS and read Unknown; its ICT page lists TerminalFour (user 2026-12-11)", "matched": ["imgSrc: /media,"]},
+      {"site": "https://www.adur-worthing.gov.uk/", "date": "20231108165919", "added": "2026-12-11", "reason": "media files named media,<id>,<language>: the site names no CMS and read Unknown; its ICT page lists TerminalFour (user 2026-12-11)", "matched": ["imgSrc: /media,"]}
     ]
   },
   "Terminus": {
