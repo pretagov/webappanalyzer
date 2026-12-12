@@ -565,6 +565,11 @@
       "fieldset.umbraco-forms-fieldset": {
         "exists": ""
       },
+      "link[href*='ontourForm']": {
+        "attributes": {
+          "href": "(?:^|/)[Cc]ontourForms?\\.css(?:[?#]|$)"
+        }
+      },
       "umbraco\\:item": {
         "exists": ""
       },
@@ -670,6 +675,7 @@
     ],
     "scripts": [
       "\\.umbraco\\.io|/Umbraco\\/Api",
+      "\\.umbraco-forms-form\\b",
       "(?:https?:(?:\\\\?/){2}(?P<site_host>[A-Za-z0-9.-]+)|[\"'(=\\s])(?:\\\\?/)umbraco(?:\\\\?/)surface(?:\\\\?/)"
     ],
     "url": [
@@ -820,7 +826,9 @@
       {"site": "https://iacharity.uk/", "date": "20260608025605", "added": "2026-12-06", "matched": ["cookie:UMB-XSRF-V"], "should_not": ["WordPress"], "reason": "Umbraco 9+'s anti-forgery cookie UMB-XSRF-V on N3O's charity donation platform (cdn.n3o.cloud); iacharity read nothing, a latest-unknown 'WordPress' -> '' on the 2026-12-01 sus list. In the url list (735k pages) 5 hosts set it: the other 4 (muslimhands, mercyrelief, mercytohumanity, global-ehsan-relief) read Umbraco"},
       {"site": "https://www.artfund.org/", "date": "20261130065429", "added": "2026-12-07", "confidence": 0, "reason": "Contentful/Nuxt site whose inline Nuxt state links its grants portal on another host, jwtRedirectTo: https://grants.artfund.org/umbraco/Surface/ArtFundIdentitySurface/LogIn - another site's Umbraco: the /umbraco/surface/ script rule counts only the site's own host or a relative path. Read Contentful/Umbraco/Headless"},
       {"site": "https://www.ceredigion.gov.uk/", "date": "20251203224706", "added": "2026-12-12", "reason": "a Cymraeg/English language choice (no other links into the site) read as a page with no CMS; its English link /resident is the council's Umbraco site - followed by the crawl as it reads a capture, now that the soft-redirect fixes (user 2026-12-12) see it: a checked fix, so a history whose capture is this stub is redone"},
-      {"site": "https://www.darlington.gov.uk/", "date": "20260416002152", "added": "2026-12-12", "confidence": 40, "matched": ["imgSrc"], "reason": "its images are in Umbraco's 8-character media folders as webp, lazy-loaded (data-src=\"/media/j4ba43v1/groove.webp\"): the relative media rule allowed only png/jpg/gif, so it read Bootstrap between Umbraco readings. 40, a candidate like the other 8-character media rules: confirmed next to a sure Umbraco reading, as here (sus uklga 2026-12-12; user 2026-12-12)"}
+      {"site": "https://www.darlington.gov.uk/", "date": "20260416002152", "added": "2026-12-12", "confidence": 40, "matched": ["imgSrc"], "reason": "its images are in Umbraco's 8-character media folders as webp, lazy-loaded (data-src=\"/media/j4ba43v1/groove.webp\"): the relative media rule allowed only png/jpg/gif, so it read Bootstrap between Umbraco readings. 40, a candidate like the other 8-character media rules: confirmed next to a sure Umbraco reading, as here (sus uklga 2026-12-12; user 2026-12-12)"},
+      {"site": "https://www.ambervalley.gov.uk/", "date": "20201021092519", "added": "2026-12-12", "matched": ["link[href*='ontourForm']", "scripts: \\.umbraco-forms-form"], "reason": "Umbraco Forms on the council's 2019 https site: its stylesheet /css/contourForms.css (Contour, Umbraco's forms package) and an inline script of its own styling '.umbraco-forms-form' inputs. Nothing else on the home page marks Umbraco, so 2018-11 to 2024-06 read Bootstrap/AngularJS between Umbraco readings (sus uklga 2026-12-12; user 2026-12-12). Both marks are on every home capture sampled 2019-03..2024-07; in the url list 3,485 pages load Umbraco Forms/Contour assets, all read Umbraco"},
+      {"site": "https://www.ambervalley.gov.uk/", "date": "20240703055338", "added": "2026-12-12", "matched": ["link[href*='ontourForm']", "scripts: \\.umbraco-forms-form"], "reason": "Umbraco Forms on the council's 2019 https site: its stylesheet /css/contourForms.css (Contour, Umbraco's forms package) and an inline script of its own styling '.umbraco-forms-form' inputs. Nothing else on the home page marks Umbraco, so 2018-11 to 2024-06 read Bootstrap/AngularJS between Umbraco readings (sus uklga 2026-12-12; user 2026-12-12). Both marks are on every home capture sampled 2019-03..2024-07; in the url list 3,485 pages load Umbraco Forms/Contour assets, all read Umbraco"}
     ]
   },
   "UMI.CMS": {
