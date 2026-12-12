@@ -1816,6 +1816,11 @@
       "script": {
         "text": "'TcmId':"
       },
+      "a[tcmuri]": {
+        "attributes": {
+          "tcmuri": "^tcm:\\d{1,3}-\\d{1,7}"
+        }
+      },
       "tcdl\\:componentfield": {
         "exists": ""
       }
@@ -1832,7 +1837,8 @@
       {"site": "http://www.craftscouncil.org.uk/", "date": "20221019093816", "added": "2026-12-01", "should_not": ["SDL Tridion"], "trumped": ["SDL Tridion{50} by Wagtail"], "reason": "a Wagtail page whose resized image keeps its upload's Tridion-era name, .../fill-1x1|format-jpeg/claire_whitaker_obe_tcm63-424752.jpg: the filename rule (80) tied Wagtail's rendition rule (80) and the page read SDL Tridion/Wagtail, a one-capture blip (sus 2026-11-29). A filename survives any re-upload, so it is weaker than a CMS's own marks: 50, overruled by a surer CMS, still read alone (user 2026-12-01)"},
       {"site": "http://www.rspb.org.uk/", "date": "20111108133142", "added": "2026-10-09", "reason": "Tridion images with a 1-digit publication id and 5-digit items: oglogo_tcm9-283522.gif, kittiwake90_tcm9-57293_v2.jpg. Was Microsoft ASP.NET[2] (2026-10-08)"},
       {"site": "http://www.cipd.co.uk/", "date": "20130313080836", "added": "2026-11-18", "confidence": 100, "reason": "Tridion's own <tcdl:ComponentField> in the page (100; its _tcm11- images alone are 80) and its _tcm11- images; the News box's one /NR/rdonlyres/ thumbnail read MCMS at full confidence and trumped Tridion's 80 (a 2011-2013 MCMS era between Tridion)", "should_not": ["Microsoft Content Management Server"]},
-      {"site": "http://www.cipd.co.uk/", "date": "20110429234731", "added": "2026-11-18", "reason": "the same page two weeks after the move to Tridion, read MCMS from the News box thumbnail", "should_not": ["Microsoft Content Management Server"]}
+      {"site": "http://www.cipd.co.uk/", "date": "20110429234731", "added": "2026-11-18", "reason": "the same page two weeks after the move to Tridion, read MCMS from the News box thumbnail", "should_not": ["Microsoft Content Management Server"]},
+      {"site": "http://www.lbhf.gov.uk/", "date": "20060308054853", "added": "2026-12-12", "matched": ["a[tcmuri]"], "reason": "Tridion's dynamic links carry their item's tcmuri attribute (tcmuri=\"tcm:21-35087\"): read Classic ASP between Tridion readings (sus uklga 2026-12-12; user 2026-12-12)"}
     ]
   },
   "Seal Subscriptions": {

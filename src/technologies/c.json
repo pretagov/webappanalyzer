@@ -7544,6 +7544,13 @@
     "imgSrc": [
       "\\.x[0-9a-f]{8}\\.(?:jpe?g|png|gif|webp|svg)\\?(?:[^&]*&)*(?:w|h|q|f|crop|width|height|quality|format)="
     ],
+    "dom": {
+      "link[href*='lements/']": {
+        "attributes": {
+          "href": "^(?:https?://{host})?/site-?elements/"
+        }
+      }
+    },
     "scriptSrc": [
       "^(?:https?://[^/]+)?/site-?elements/"
     ],
@@ -7576,7 +7583,8 @@
       {"site": "https://www.bch.co.uk/", "date": "20250309233336", "added": "2026-11-25", "redo_when": "site", "matched": ["imgSrc", "scripts: window\\.versionStatus", "headers:x-contensis-viewer-groups"], "reason": "Blackpool Coastal Housing on Contensis: rendition images with Contensis's query (?q=70&w=1440&crop=...) and the headless window.versionStatus script (user 2026-11-25)"},
       {"site": "http://www.macmillan.org.uk/", "date": "2010-06-01", "added": "2026-11-25", "redo_when": "site", "matched": ["scriptSrc: ^(?:https?://[^/]+)?/site-?elements/"], "reason": "classic Contensis: its /SiteElements/ asset folder, on 13 prod hosts 2007-2026, all Contensis (user 2026-11-25: look for more markers)"},
       {"site": "http://www.macmillan.org.uk/", "date": "2010-06-01", "added": "2026-11-25", "should_not": ["Microsoft ASP.NET"], "redo_when": "site", "reason": "Contensis is a .NET product: it implies Microsoft ASP.NET (as MSL does), so classic Contensis reads Contensis, not Contensis/Microsoft ASP.NET; it implied Java and CFML, which it is not (user 2026-11-25)"},
-      {"site": "https://www.lse.ac.uk/", "date": "20240930221831", "added": "2026-11-25", "redo_when": "site", "matched": ["scriptSrc: ^(?:https?://[^/]+)?/site-?elements/", "headers:x-contensis-viewer-groups"], "reason": "the new-style /site-elements/ folder and the x-contensis-viewer-groups header (it also has the generator) (user 2026-11-25; matched 2026-11-26)"}
+      {"site": "https://www.lse.ac.uk/", "date": "20240930221831", "added": "2026-11-25", "redo_when": "site", "matched": ["scriptSrc: ^(?:https?://[^/]+)?/site-?elements/", "headers:x-contensis-viewer-groups"], "reason": "the new-style /site-elements/ folder and the x-contensis-viewer-groups header (it also has the generator) (user 2026-11-25; matched 2026-11-26)"},
+      {"site": "http://www.gateshead.gov.uk/", "date": "20060820073956", "added": "2026-12-12", "matched": ["link[href*='lements/']"], "reason": "Contensis's /SiteElements/ folder in the page's stylesheets (/SiteElements/styles/user.css), no script from it: read ASP.NET between Contensis readings (sus uklga 2026-12-12; user 2026-12-12)"}
     ]
   },
   "ContentBot": {
