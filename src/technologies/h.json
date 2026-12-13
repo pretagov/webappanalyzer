@@ -720,7 +720,7 @@
     "cpe": "cpe:2.3:a:ibm:lotus_domino:*:*:*:*:*:*:*:*",
     "description": "HCL Domino, formerly called IBM Domino (1995) and Lotus Domino (1989), is an enterprise server application development platform.",
     "headers": {
-      "Server": "^Lotus-Domino$"
+      "Server": "^Lotus-Domino(?:/[\\d.]+)?$"
     },
     "icon": "HCL Domino.svg",
     "implies": [
