@@ -460,25 +460,25 @@
   "Umbraco": {
     "all": [
       {
-        "imgSrc": "^/media/[0-9]{4,}/[^/]*(?:png|jpe?g|gif|webp|svg|avif)",
+        "imgSrc": "^/media/[0-9]{4,}/[^/]*\\.(?:png|jpe?g|gif|webp|svg|avif|ico|bmp|tiff?|jfif)",
         "headers": {
           "X-AspNet-Version": ""
         }
       },
       {
-        "imgSrc": "^/media/[0-9]{4,}/[^/]*(?:png|jpe?g|gif|webp|svg|avif)",
+        "imgSrc": "^/media/[0-9]{4,}/[^/]*\\.(?:png|jpe?g|gif|webp|svg|avif|ico|bmp|tiff?|jfif)",
         "headers": {
           "X-Powered-By": "ASP\\.NET"
         }
       },
       {
-        "imgSrc": "^/media/[0-9]{4,}/[^/]*(?:png|jpe?g|gif|webp|svg|avif)",
+        "imgSrc": "^/media/[0-9]{4,}/[^/]*\\.(?:png|jpe?g|gif|webp|svg|avif|ico|bmp|tiff?|jfif)",
         "cookies": {
           "ASP.NET_SessionId": ""
         }
       },
       {
-        "imgSrc": "^/media/[0-9]{4,}/[^/]*(?:png|jpe?g|gif|webp|svg|avif)",
+        "imgSrc": "^/media/[0-9]{4,}/[^/]*\\.(?:png|jpe?g|gif|webp|svg|avif|ico|bmp|tiff?|jfif)",
         "dom": {
           "a[href$='.aspx']": {
             "attributes": {
@@ -488,31 +488,31 @@
         }
       },
       {
-        "imgSrc": "^(?:(?:https?:)?//[^/]+)?/(?:[^?#]*/)?media/(?-i:(?=[a-z]*[0-9])[0-9a-z]{8})/[^/?#]+\\.(?:jpe?g|png|gif|webp|svg|avif)",
+        "imgSrc": "^(?:(?:https?:)?//[^/]+)?/(?:[^?#]*/)?media/(?-i:(?=[a-z]*[0-9])[0-9a-z]{8})/[^/?#]+\\.(?:png|jpe?g|gif|webp|svg|avif|ico|bmp|tiff?|jfif)",
         "headers": {
           "X-AspNet-Version": ""
         }
       },
       {
-        "imgSrc": "^(?:(?:https?:)?//[^/]+)?/(?:[^?#]*/)?media/(?-i:(?=[a-z]*[0-9])[0-9a-z]{8})/[^/?#]+\\.(?:jpe?g|png|gif|webp|svg|avif)",
+        "imgSrc": "^(?:(?:https?:)?//[^/]+)?/(?:[^?#]*/)?media/(?-i:(?=[a-z]*[0-9])[0-9a-z]{8})/[^/?#]+\\.(?:png|jpe?g|gif|webp|svg|avif|ico|bmp|tiff?|jfif)",
         "headers": {
           "X-Powered-By": "ASP\\.NET"
         }
       },
       {
-        "imgSrc": "^(?:(?:https?:)?//[^/]+)?/(?:[^?#]*/)?media/(?-i:(?=[a-z]*[0-9])[0-9a-z]{8})/[^/?#]+\\.(?:jpe?g|png|gif|webp|svg|avif)",
+        "imgSrc": "^(?:(?:https?:)?//[^/]+)?/(?:[^?#]*/)?media/(?-i:(?=[a-z]*[0-9])[0-9a-z]{8})/[^/?#]+\\.(?:png|jpe?g|gif|webp|svg|avif|ico|bmp|tiff?|jfif)",
         "cookies": {
           "ASP.NET_SessionId": ""
         }
       },
       {
-        "imgSrc": "^(?:(?:https?:)?//[^/]+)?/(?:[^?#]*/)?media/(?-i:(?=[a-z]*[0-9])[0-9a-z]{8})/[^/?#]+\\.(?:jpe?g|png|gif|webp|svg|avif)",
+        "imgSrc": "^(?:(?:https?:)?//[^/]+)?/(?:[^?#]*/)?media/(?-i:(?=[a-z]*[0-9])[0-9a-z]{8})/[^/?#]+\\.(?:png|jpe?g|gif|webp|svg|avif|ico|bmp|tiff?|jfif)",
         "cookies": {
           "\\.AspNetCore\\..+": ""
         }
       },
       {
-        "imgSrc": "^/media/[0-9]{4,}/[^/]*(?:png|jpe?g|gif|webp|svg|avif)",
+        "imgSrc": "^/media/[0-9]{4,}/[^/]*\\.(?:png|jpe?g|gif|webp|svg|avif|ico|bmp|tiff?|jfif)",
         "dom": {
           "form[action*='.aspx']": {
             "attributes": {
@@ -533,11 +533,6 @@
     "cpe": "cpe:2.3:a:umbraco:umbraco:*:*:*:*:*:*:*:*",
     "description": "Umbraco is an open-source Microsoft ASP.NET based content management system.",
     "dom": {
-      "link[rel*='icon'][href^='/media/']": {
-        "attributes": {
-          "href": "^/media/[0-9]+/"
-        }
-      },
       "link[href*='umbracoAutoForm.css']": {
         "exists": ""
       },
@@ -638,14 +633,13 @@
       "/media/.*rxy=[0-9.]+,[0-9.]",
       "/media/[0-9]{4,7}/[^/?]+\\.[a-z]+\\?(?:[^#]*&(?:amp;)?)?(?:width|height|center|anchor)=\\;confidence:60",
       "/media/[0-9a-z]{8}/[^/?]+\\.[a-z]+\\?(?:[^#]*&(?:amp;)?)?(?:width|height|center|anchor)=",
-      "^(?:(?:https?:)?//(?:[^/]+\\.(?:azurewebsites\\.net|azureedge\\.net|azurefd\\.net|blob\\.core\\.windows\\.net|umbraco\\.io|s3\\.amazonaws\\.com)|localhost(?::\\d+)?|{domain}))?/media/[0-9]{7}/[^/]*(?:png|jpe?g|gif|webp|svg|avif)\\;confidence:50",
-      "^(?:(?:https?:)?//(?:[^/]+\\.(?:azurewebsites\\.net|azureedge\\.net|azurefd\\.net|blob\\.core\\.windows\\.net|umbraco\\.io|s3\\.amazonaws\\.com)|localhost(?::\\d+)?|{domain}))?/media/[0-9a-z]{8}/[^/]*(?:png|jpg|gif)\\;confidence:40",
-      "^(?:(?:https?:)?//(?:[^/]+\\.(?:azurewebsites\\.net|azureedge\\.net|azurefd\\.net|blob\\.core\\.windows\\.net|umbraco\\.io|s3\\.amazonaws\\.com)|localhost(?::\\d+)?|{domain}))?/media/[0-9]{4,}/[^/]*(?:png|jpe?g|gif|webp|svg|avif)\\;confidence:30",
+      "^(?:(?:https?:)?//(?:[^/]+\\.(?:azurewebsites\\.net|azureedge\\.net|azurefd\\.net|blob\\.core\\.windows\\.net|umbraco\\.io|s3\\.amazonaws\\.com)|localhost(?::\\d+)?|{domain}))?/media/[0-9]{7}/[^/]*\\.(?:png|jpe?g|gif|webp|svg|avif|ico|bmp|tiff?|jfif)\\;confidence:50",
+      "^(?:(?:https?:)?//(?:[^/]+\\.(?:azurewebsites\\.net|azureedge\\.net|azurefd\\.net|blob\\.core\\.windows\\.net|umbraco\\.io|s3\\.amazonaws\\.com)|localhost(?::\\d+)?|{domain}))?/media/[0-9a-z]{8}/[^/]*\\.(?:png|jpe?g|gif|webp|svg|avif|ico|bmp|tiff?|jfif)\\;confidence:40",
+      "^(?:(?:https?:)?//(?:[^/]+\\.(?:azurewebsites\\.net|azureedge\\.net|azurefd\\.net|blob\\.core\\.windows\\.net|umbraco\\.io|s3\\.amazonaws\\.com)|localhost(?::\\d+)?|{domain}))?/media/[0-9]{4,}/[^/]*\\.(?:png|jpe?g|gif|webp|svg|avif|ico|bmp|tiff?|jfif)\\;confidence:30",
       "/media/[0-9a-z]*[a-z][0-9a-z]*/[^/?]+\\?(?:[^/]*[&;])?v=[0-9a-f]{15}(?:&|$)\\;confidence:75",
       "/media/[0-9a-z]{8}/[^/?]+\\?(?:[^/]*[&;])?cc=[0-9.]+,[0-9.]+,[0-9.]+,[0-9.]+\\;confidence:75",
-      "^(?:https?:)?//[^/]+/(?:[^?#]*/)?media/(?-i:(?=[a-z]*[0-9])[0-9a-z]{8})/[^/?#]+\\.(?:jpe?g|png|gif|webp|svg|avif)\\;confidence:40",
-      "ImageGen\\.ashx",
-      "^(?:(?:https?:)?//{domain})?/media/(?-i:(?=[a-z]*[0-9])[0-9a-z]{8})/[^/?#]+\\.(?:webp|avif)(?:$|[?#])\\;confidence:40"
+      "^(?:https?:)?//[^/]+/(?:[^?#]*/)?media/(?-i:(?=[a-z]*[0-9])[0-9a-z]{8})/[^/?#]+\\.(?:png|jpe?g|gif|webp|svg|avif|ico|bmp|tiff?|jfif)\\;confidence:40",
+      "ImageGen\\.ashx"
     ],
     "implies": [
       "Microsoft ASP.NET"
@@ -798,7 +792,7 @@
       {"site": "https://www.glastonburyabbey.com/", "date": "20191112175844", "added": "2026-12-10", "confidence": 0, "reason": "a listing badge from media.dayoutwiththekids.co.uk/media/32070/ (that site's Umbraco) read Apache/PHP/Umbraco? 2019-21 (user 2026-12-10)"},
       {"site": "https://www.begambleaware.org/", "date": "20200204190421", "added": "2026-12-09", "confidence": 50, "matched": ["scriptSrc: [?&]cdv="], "reason": "ClientDependency's cache-busting version as a 9-10 digit number (/assets/scripts/app/*.js?cdv=1823006654), Umbraco's default: begambleaware 2020 read nothing, the Unknown 0.9y between gambleaware's two Umbraco eras. In the url list 63 of the 64 hosts with a 9+ digit cdv that map to a history had Umbraco then (the 64th, bcfc.com's charity page, has no captures 2012-22; its homepage read Umbraco 2017-21)"},
       {"site": "https://www.irse.org/", "date": "20261130021910", "added": "2026-12-09", "confidence": 0, "reason": "DNN's ClientDependency versions are 1-4 digits (/js/dnn.js?cdv=1702; 5,585 DNN urls on /Portals/, /Resources/, /DesktopModules/): a short cdv must not read Umbraco"},
-      {"site": "http://www.britishlegion.org.uk/", "date": "20090418041327", "added": "2026-11-27", "redo_when": "site", "matched": ["link[rel*='icon'][href^='/media/']->href"], "reason": "its shortcut icon is an Umbraco media item, /media/308/favicon.ico, on the layout confirmed Umbraco from 2010-12 and by X-Umbraco-Version from 2011 (IIS 6/ASP.NET throughout). Was the candidate row (2026-06-11): its numbered /media/ images and ASP.NET_SessionId now confirm it too"},
+      {"site": "http://www.britishlegion.org.uk/", "date": "20090418041327", "added": "2026-11-27", "redo_when": "site", "matched": ["all:Umbraco&", "imgSrc"], "reason": "2026-12-13: the icon rule is gone (icons are images; it read GOSS iCM's /media/<id>/<Name>/<size>/ favicons as Umbraco) - the image rules now take any image format, .ico included, and the all-sets confirm it with ASP.NET. Was: its shortcut icon is an Umbraco media item, /media/308/favicon.ico, on the layout confirmed Umbraco from 2010-12 and by X-Umbraco-Version from 2011 (IIS 6/ASP.NET throughout). Was the candidate row (2026-06-11): its numbered /media/ images and ASP.NET_SessionId now confirm it too"},
       {"site": "http://www.natcen.ac.uk/", "date": "20160611164356", "added": "2026-10-27", "reason": "CropUp image paths /CropUp/<crop>/media/<id>/: natcen 2013-23 flipped Umbraco <-> Microsoft ASP.NET where a capture had no plain /media/<id>/ image; brit-thoracic 2014-19 and newcommunity 2013-18 read nothing"},
       {"site": "https://www.nga.org.uk/", "date": "20261017043530", "added": "2025-06-18", "reason": "CMS detect says Umbraco - /media/tjlhbl03/shutterstock_1738679645-copy.jpg?width=200&height=200&format=webp&quality=80&rnd=133275772300930000"},
       {"site": "https://www.arthritis-uk.org/", "date": "20261017114747", "added": "2025-06-18", "reason": "ModelsBuilder in title attr + umb-block class"},
@@ -820,7 +814,7 @@
       {"site": "http://www.fote.org.uk/", "date": "20061014222534", "added": "2026-11-26", "redo_when": "sus", "matched": ["link[href*='umbracoAutoForm.css']->exists"], "reason": "Umbraco's AutoForm stylesheet umbracoAutoForm.css (Umbraco 3/4 era); fote read Unknown/ASP.NET 2006-11 with numbered /media/ images only a candidate"},
       {"site": "http://www.rfs.org.uk/", "date": "20141022112836", "added": "2026-11-26", "redo_when": "sus", "matched": ["input[name*='$UmbracoLoginView$']->exists"], "reason": "a member login built from Umbraco's UmbracoLoginView control (UmbracoLoginView$Login1$UserName); rfs read Unknown 2014-21"},
       {"site": "http://www.flamingopool.co.uk/", "date": "20160315105542", "added": "2026-11-26", "should_not": ["Umbraco"], "reason": "a PHP site on a host that also sends X-Powered-By ASP.NET; its only numbered /media/ image is hotlinked from troonfc.com, so the ASP.NET + own /media/ rule must not fire"},
-      {"site": "http://www.outwardbound.org.uk/", "date": "20190318102436", "added": "2026-11-27", "redo_when": "sus", "matched": ["link[rel*='icon'][href^='/media/']->href"], "reason": "an icon link to the site's own Umbraco media item, /media/322717/favicon.ico, with 75 numbered /media/ images and no other Umbraco marker; read Umbraco to 2018-11, Craft from 2019-05. Same-site /media/<n>/ icons: 9 cached sites, all Umbraco (2026-11-27)"},
+      {"site": "http://www.outwardbound.org.uk/", "date": "20190318102436", "added": "2026-11-27", "redo_when": "sus", "matched": ["imgSrc"], "reason": "2026-12-13: the icon rule is gone (icons are images): its favicon.ico and numbered /media/ images are read by the image rules, which now take any image format, and its /DependencyHandler.axd scripts confirm Umbraco. Was: an icon link to the site's own Umbraco media item, /media/322717/favicon.ico, with 75 numbered /media/ images and no other Umbraco marker; read Umbraco to 2018-11, Craft from 2019-05. Same-site /media/<n>/ icons: 9 cached sites, all Umbraco (2026-11-27)"},
       {"site": "https://www.begambleaware.org/", "date": "20200211152719", "added": "2026-11-27", "confidence": 50, "redo_when": "site", "reason": "A numbered /media/<id>/ image (/media/1058/logo-resize-3.png) was its only clue, a candidate at 30: nginx, no ASP.NET header, cookie or .aspx, no /media/ icon. Since 2026-12-09 its ClientDependency cdv=1823006654 on /assets/scripts/app/*.js reads it at 50 (user 2026-12-09: 'change its expected to 50'). The same template read confirmed Umbraco to 2020-01-01; Drupal from 2020-12. Was the candidate row, replacing britishlegion 2009, which its /media/ favicon and ASP.NET confirm"},
       {"site": "https://canoncollins.org/", "date": "20240714112224", "added": "2026-11-27", "should_not": ["Umbraco"], "reason": "WordPress whose site icon is on another host's /media/2021/02/ (a DigitalOcean Space): the icon rule is for the site's own /media/<n>/ only"},
       {"site": "https://iacharity.uk/", "date": "20260608025605", "added": "2026-12-06", "matched": ["cookie:UMB-XSRF-V"], "should_not": ["WordPress"], "reason": "Umbraco 9+'s anti-forgery cookie UMB-XSRF-V on N3O's charity donation platform (cdn.n3o.cloud); iacharity read nothing, a latest-unknown 'WordPress' -> '' on the 2026-12-01 sus list. In the url list (735k pages) 5 hosts set it: the other 4 (muslimhands, mercyrelief, mercytohumanity, global-ehsan-relief) read Umbraco"},
@@ -828,7 +822,11 @@
       {"site": "https://www.ceredigion.gov.uk/", "date": "20251203224706", "added": "2026-12-12", "reason": "a Cymraeg/English language choice (no other links into the site) read as a page with no CMS; its English link /resident is the council's Umbraco site - followed by the crawl as it reads a capture, now that the soft-redirect fixes (user 2026-12-12) see it: a checked fix, so a history whose capture is this stub is redone"},
       {"site": "https://www.darlington.gov.uk/", "date": "20260416002152", "added": "2026-12-12", "confidence": 40, "matched": ["imgSrc"], "reason": "its images are in Umbraco's 8-character media folders as webp, lazy-loaded (data-src=\"/media/j4ba43v1/groove.webp\"): the relative media rule allowed only png/jpg/gif, so it read Bootstrap between Umbraco readings. 40, a candidate like the other 8-character media rules: confirmed next to a sure Umbraco reading, as here (sus uklga 2026-12-12; user 2026-12-12)"},
       {"site": "https://www.ambervalley.gov.uk/", "date": "20201021092519", "added": "2026-12-12", "matched": ["link[href*='ontourForm']", "scripts: \\.umbraco-forms-form"], "reason": "Umbraco Forms on the council's 2019 https site: its stylesheet /css/contourForms.css (Contour, Umbraco's forms package) and an inline script of its own styling '.umbraco-forms-form' inputs. Nothing else on the home page marks Umbraco, so 2018-11 to 2024-06 read Bootstrap/AngularJS between Umbraco readings (sus uklga 2026-12-12; user 2026-12-12). Both marks are on every home capture sampled 2019-03..2024-07; in the url list 3,485 pages load Umbraco Forms/Contour assets, all read Umbraco"},
-      {"site": "https://www.ambervalley.gov.uk/", "date": "20240703055338", "added": "2026-12-12", "matched": ["link[href*='ontourForm']", "scripts: \\.umbraco-forms-form"], "reason": "Umbraco Forms on the council's 2019 https site: its stylesheet /css/contourForms.css (Contour, Umbraco's forms package) and an inline script of its own styling '.umbraco-forms-form' inputs. Nothing else on the home page marks Umbraco, so 2018-11 to 2024-06 read Bootstrap/AngularJS between Umbraco readings (sus uklga 2026-12-12; user 2026-12-12). Both marks are on every home capture sampled 2019-03..2024-07; in the url list 3,485 pages load Umbraco Forms/Contour assets, all read Umbraco"}
+      {"site": "https://www.ambervalley.gov.uk/", "date": "20240703055338", "added": "2026-12-12", "matched": ["link[href*='ontourForm']", "scripts: \\.umbraco-forms-form"], "reason": "Umbraco Forms on the council's 2019 https site: its stylesheet /css/contourForms.css (Contour, Umbraco's forms package) and an inline script of its own styling '.umbraco-forms-form' inputs. Nothing else on the home page marks Umbraco, so 2018-11 to 2024-06 read Bootstrap/AngularJS between Umbraco readings (sus uklga 2026-12-12; user 2026-12-12). Both marks are on every home capture sampled 2019-03..2024-07; in the url list 3,485 pages load Umbraco Forms/Contour assets, all read Umbraco"},
+      {"site": "https://www.gateshead.gov.uk/", "date": "20181105221016", "added": "2026-12-13", "should_not": ["Umbraco"], "reason": "a GOSS iCM council whose favicon and touch icons are GOSS media, /media/253/Fav-Icon/image/favicon.png?m=...: the Umbraco icon rule (link[rel*='icon'] href ^/media/<n>/) confirmed Umbraco on it, so gateshead read GOSS iCM/Umbraco 2019-21. GOSS iCM's media paths go a level deeper than Umbraco's, /media/<id>/<Name>/<size>/<file> (26 hosts in the url list, all GOSS councils; Umbraco 4-7 is /media/<id>/<file>, 574 hosts, none deeper); the icon links already reach the image rules (wap.py takes every link[rel*='icon'] as an image), so the separate icon rule goes and the image rules take any image format (user 2026-12-13)"},
+      {"site": "https://www.e-lindsey.gov.uk/", "date": "20190114000249", "added": "2026-12-13", "should_not": ["Umbraco"], "reason": "GOSS iCM: favicon /media/4607/ELDC-Favicon/favicon/favicon-32x32.png read Umbraco by the icon rule (sus uklga 2026-12-13)"},
+      {"site": "https://guildford.gov.uk/", "date": "20190112142152", "added": "2026-12-13", "should_not": ["Umbraco"], "reason": "GOSS iCM: favicon /media/22977/Guildford-Favicon/favicon/favicon_guildford.png read Umbraco by the icon rule (sus uklga 2026-12-13)"},
+      {"site": "http://www.durham.gov.uk/", "date": "20180119073256", "added": "2026-12-13", "should_not": ["Umbraco"], "reason": "GOSS iCM with X-Powered-By ASP.NET: a news image in the folder /media/23306/Vouchers-offer-perfect-Christmas-gift-for-family-history-fans/carouselfive/... matched the numbered-media rule on the 'gif' of 'gift' - the rule had no dot before the extension - so durham read GOSS iCM/Umbraco around Christmas 2017 (sus uklga 2026-12-13)"}
     ]
   },
   "UMI.CMS": {
