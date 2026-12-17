@@ -1817,11 +1817,22 @@
       1
     ],
     "description": "Terminalfour is a digital engagement and web content management platform for higher education.",
-    "dom": "[id^='d.en.'], [name^='d.en.']",
+    "dom": {
+      "[id^='d.en.'], [name^='d.en.']": {
+        "exists": ""
+      },
+      "a[href*='=d.en.']": {
+        "attributes": {
+          "href": "[?&][a-z]+=d\\.en\\.\\d+"
+        }
+      }
+    },
     "icon": "Terminalfour.svg",
     "imgSrc": [
       "terminalfour\\.net/",
-      "/media,\\d+,\\w+\\.\\w+"
+      "/media,\\d+,\\w+\\.\\w+",
+      "/filetoupload,\\d+,\\w+\\.\\w+",
+      "/t4_\\d{15,}\\.(?:jpe?g|png|gif)"
     ],
     "meta": {
       "editingPage": "terminalfour\\.net",
@@ -1835,13 +1846,17 @@
       {"site": "http://www.adur-worthing.gov.uk/", "date": "20131002023135", "added": "2026-12-11", "reason": "media files named media,<id>,<language>: the site names no CMS and read Unknown; its ICT page lists TerminalFour (user 2026-12-11)", "matched": ["imgSrc: /media,"]},
       {"site": "https://www.adur-worthing.gov.uk/", "date": "20231108165919", "added": "2026-12-11", "reason": "media files named media,<id>,<language>: the site names no CMS and read Unknown; its ICT page lists TerminalFour (user 2026-12-11)", "matched": ["imgSrc: /media,"]},
       {"site": "https://www.adur-worthing.gov.uk/", "date": "20261204212025", "added": "2026-12-11", "reason": "content ids d.en.<id>: Aberdeen, Exeter, Manchester and St Andrews universities' live pages show no other marker (user 2026-12-11)", "matched": ["[id^='d.en.']"]},
+      {"site": "http://www.worthing.gov.uk/", "date": "20070228215849", "added": "2026-12-17", "reason": "home page images named Filetoupload,<id>,en: the media,<id>,<language> scheme under its upload name; read Unknown between Terminalfour captures (sus uklga; user 2026-12-17)", "matched": ["imgSrc: /filetoupload,"]},
+      {"site": "http://www.worthing.gov.uk/", "date": "20070528065739", "added": "2026-12-17", "reason": "home page images named Filetoupload,<id>,en: the media,<id>,<language> scheme under its upload name; read Unknown between Terminalfour captures (sus uklga; user 2026-12-17)", "matched": ["imgSrc: /filetoupload,"]},
+      {"site": "http://www.gedling.gov.uk/", "date": "20111117033825", "added": "2026-12-17", "reason": "promotion images named t4_<19 digits>.jpg under /media/gedling/content/images/: read Unknown 2011-12 (also midulstercouncil.org 2015 in the url list; sus uklga; user 2026-12-17)", "matched": ["imgSrc: /t4_"]},
       {"site": "http://www.hope.ac.uk/", "date": "20120508085100", "added": "2026-12-11", "reason": "media files named media,<id>,<language>; capture date from the url list, not run yet (the archive refuses the Mac)", "matched": ["imgSrc: /media,"]},
       {"site": "http://www.hope.ac.uk/", "date": "20180702150523", "added": "2026-12-11", "reason": "media files named media,<id>,<language>; capture date from the url list, not run yet (the archive refuses the Mac)", "matched": ["imgSrc: /media,"]},
       {"site": "http://www.glyndwr.ac.uk/", "date": "20080915034104", "added": "2026-12-11", "reason": "media files named media,<id>,<language>; capture date from the url list, not run yet (the archive refuses the Mac)", "matched": ["imgSrc: /media,"]},
       {"site": "http://www.glyndwr.ac.uk/", "date": "20130317004247", "added": "2026-12-11", "reason": "media files named media,<id>,<language>; capture date from the url list, not run yet (the archive refuses the Mac)", "matched": ["imgSrc: /media,"]},
       {"site": "https://www.exeter.ac.uk/", "date": "2026-06-01", "added": "2026-12-11", "reason": "content ids d.en.<id>, on its live page 2026-12-11 with no other marker; DATE GUESSED, never run", "matched": ["[id^='d.en.']"]},
       {"site": "https://www.abdn.ac.uk/", "date": "2026-06-01", "added": "2026-12-11", "reason": "content ids d.en.<id>, on its live page 2026-12-11 with no other marker; DATE GUESSED, never run", "matched": ["[id^='d.en.']"]},
-      {"site": "https://www.st-andrews.ac.uk/", "date": "2026-06-01", "added": "2026-12-11", "reason": "content ids d.en.<id>, on its live page 2026-12-11 with no other marker; DATE GUESSED, never run", "matched": ["[id^='d.en.']"]}
+      {"site": "https://www.st-andrews.ac.uk/", "date": "2026-06-01", "added": "2026-12-11", "reason": "content ids d.en.<id>, on its live page 2026-12-11 with no other marker; DATE GUESSED, never run", "matched": ["[id^='d.en.']"]},
+      {"site": "http://www.newark-sherwooddc.gov.uk/", "date": "20141023183709", "added": "2026-12-14", "reason": "content ids d.en.<id> in link queries only, its events calendar's /eventsCalendar/t4.do?lang=en&dt=d.en.46593: read IIS between Terminalfour readings (sus uklga 2026-12-13; user 2026-12-14)", "matched": ["a[href*='=d.en.']"]}
     ]
   },
   "Terminus": {

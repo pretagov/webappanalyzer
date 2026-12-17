@@ -4061,9 +4061,6 @@
     "cpe": "cpe:2.3:a:wordpress:wordpress:*:*:*:*:*:*:*:*",
     "description": "WordPress is a free and open-source content management system written in PHP and paired with a MySQL or MariaDB database. Features include a plugin architecture and a template system.",
     "dom": {
-      "div[class*='wp-block-group'] > div[class*='wp-block-']": {
-        "exists": "\\;confidence:50"
-      },
       "link[rel=stylesheet][href*='/wp-content/']": {
         "exists": "\\;confidence:50"
       },
@@ -4116,7 +4113,7 @@
       "wp-static\\.assets\\.sh/"
     ],
     "scripts": [
-      "/wp-content\\;confidence:30"
+      "(?:https?:(?:\\\\?/){2}{domain}|[\"'(=\\s])(?:\\\\?/)wp-content\\;confidence:30"
     ],
     "website": "https://wordpress.org",
     "_img_pos": [

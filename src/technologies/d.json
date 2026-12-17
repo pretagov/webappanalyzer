@@ -2384,7 +2384,7 @@
       "^https?://[^/]+(?:/data)?/assets/[\\da-z]{8}-[\\da-z]{4}-[\\da-z]{4}-[\\da-z]{4}-[\\da-z]{12}(?:\\?.*)?$"
     ],
     "_tests": [
-      {"site": "https://www.emma.cam.ac.uk/", "date": "20261209184526", "added": "2026-12-10", "matched": ["imgSrc: ^https?://[^/]+(?:/data)?/assets/"], "reason": "its Directus assets show only inside Next.js image-proxy urls, /_next/image?url=https%3A%2F%2Fdirectus.emma.cam.ac.uk%2Fassets%2F<uuid>; read Next.js/Headless until the proxy's own image was collected (user 2026-12-10)"}
+      {"site": "https://www.biblesociety.org.uk/", "date": "20261016081828", "added": "2026-12-10", "matched": ["imgSrc: ^https?://[^/]+(?:/data)?/assets/"], "reason": "its Directus assets show only inside Next.js image-proxy urls, /_next/image?url=https%3A%2F%2Fdirectus.emma.cam.ac.uk%2Fassets%2F<uuid>; read Next.js/Headless until the proxy's own image was collected (user 2026-12-10) - re-pinned from https://www.emma.cam.ac.uk/ 20261209184526: a live read (url list archived=False), never an archive capture; the archive has no capture of this era there, so https://www.biblesociety.org.uk/ 20261016081828 carries the same marker (2026-12-14)"}
     ]
   },
   "Direktonline": {
@@ -4167,9 +4167,14 @@
     },
     "cpe": "cpe:2.3:a:drupal:drupal:*:*:*:*:*:*:*:*",
     "description": "Drupal is a free and open-source web content management framework.",
-    "dom": [
-      "link[href*='/sites/default/themes/'], link[href*='/sites/all/themes/'], link[href*='/sites/default/modules/'], link[href*='/sites/all/modules/'], style[href*='/sites/default/themes/'], style[href*='/sites/all/themes/'], style[href*='/sites/default/modules/'], style[href*='/sites/all/modules/']"
-    ],
+    "dom": {
+      "[data-drupal-selector], [data-drupal-link-system-path]": {
+        "exists": "\\;confidence:50"
+      },
+      "link[href*='/sites/default/themes/'], link[href*='/sites/all/themes/'], link[href*='/sites/default/modules/'], link[href*='/sites/all/modules/'], style[href*='/sites/default/themes/'], style[href*='/sites/all/themes/'], style[href*='/sites/default/modules/'], style[href*='/sites/all/modules/']": {
+        "exists": ""
+      }
+    },
     "headers": {
       "Expires": "19 Nov 1978;\\confidence:75",
       "X-Drupal-Cache": "",
@@ -4179,6 +4184,9 @@
       "<(?:link|style|script|img)[^>]+\"/sites/(?:[a-z0-9._-]+/(?:modules|files)|(?:all|default|[a-z0-9_-]+\\.[a-z0-9._-]+)/themes)/"
     ],
     "icon": "Drupal.svg",
+    "imgSrc": [
+      "/(?:sites|assets)/[A-Za-z_0-9.-]+/files/.*\\?itok=[A-Za-z0-9]+$\\;confidence:90"
+    ],
     "implies": [
       "PHP"
     ],
@@ -4196,6 +4204,10 @@
       "drupal_internal__nid",
       "DrupalNodeRoute",
       "DrupalGlobals"
+    ],
+    "_tests": [
+      {"site": "https://www.eden.gov.uk/", "date": "20240423111230", "added": "2026-12-16", "should_not": ["Drupal"], "reason": "the former Eden council's Umbraco site (its /media/<id>/...?anchor=center&mode=crop images, DependencyHandler.axd bundles) carrying a header and footer copied from Westmorland and Furness's LocalGov Drupal site, whose data-drupal-selector and data-drupal-link-system-path attributes read Drupal: one CMS serves the content (user 2026-12-16). Those attributes are a weak sign at 50, and Umbraco's surer reading trumps them"},
+      {"site": "http://www.oneyoungworld.com/", "date": "20150820154749", "added": "2026-12-16", "matched": ["imgSrc: /(?:sites|assets)/"], "reason": "a multisite folder named for its domain, /sites/oneyoungworld.com/files/styles/<style>/public/...?itok=: the image-style rule took only letters, digits and _ in the folder name, so the page read PHP (sus gaps 2026-12-16; user 2026-12-16)"}
     ],
     "website": "https://www.drupal.org/"
   },

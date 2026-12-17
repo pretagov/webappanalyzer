@@ -2171,9 +2171,12 @@
     "description": "Adobe GoLive is a WYSIWYG HTML editor and web site management application.",
     "icon": "Adobe GoLive.png",
     "meta": {
-      "generator": "Adobe GoLive(?:\\s([\\d.]+))?\\;version:\\1"
+      "generator": "(?:Adobe GoLive|^GoLive CyberStudio)(?:\\s([\\d.]+))?\\;version:\\1"
     },
-    "website": "https://www.adobe.com/products/golive"
+    "website": "https://www.adobe.com/products/golive",
+    "_tests": [
+      {"site": "http://www.cheltenham.gov.uk/", "date": "20020331112137", "added": "2026-12-14", "matched": ["meta:generator"], "reason": "generator 'GoLive CyberStudio', GoLive's name before Adobe bought it (1999): read Classic ASP; 12 url-list sites 1998-2010 (cheltenham, glos-city, dmhospice) carry it (user 2026-12-14)"}
+    ]
   },
   "Adobe Muse": {
     "cats": [

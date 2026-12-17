@@ -1797,15 +1797,16 @@
       "https://web.archive.org/images/Mpemba%20BH_67_tcm18-225732.jpg"
     ],
     "meta": {
+      "id": "^tcm:\\d{1,3}-\\d{1,7}",
       "pagetcmid": "tcm:\\d{1,3}-\\d{1,7}-\\d{1,3}"
     },
     "imgSrc": [
       "_tcm\\d{1,3}-\\d{4,7}\\;confidence:50"
     ],
     "dom": {
-      "*[data-info='tcm:']": {
+      "[data-info^='tcm:']": {
         "attributes": {
-          "data-info": "tcm:\\d{1,3}-\\d{6,7}"
+          "data-info": "^tcm:\\d{1,3}-\\d{6,7}"
         }
       },
       "a[href*='tcm:']": {
@@ -1819,6 +1820,11 @@
       "a[tcmuri]": {
         "attributes": {
           "tcmuri": "^tcm:\\d{1,3}-\\d{1,7}"
+        }
+      },
+      "[data-large^='tcm:']": {
+        "attributes": {
+          "data-large": "^tcm:\\d{1,3}-\\d{4,7}"
         }
       },
       "tcdl\\:componentfield": {
@@ -1838,7 +1844,9 @@
       {"site": "http://www.rspb.org.uk/", "date": "20111108133142", "added": "2026-10-09", "reason": "Tridion images with a 1-digit publication id and 5-digit items: oglogo_tcm9-283522.gif, kittiwake90_tcm9-57293_v2.jpg. Was Microsoft ASP.NET[2] (2026-10-08)"},
       {"site": "http://www.cipd.co.uk/", "date": "20130313080836", "added": "2026-11-18", "confidence": 100, "reason": "Tridion's own <tcdl:ComponentField> in the page (100; its _tcm11- images alone are 80) and its _tcm11- images; the News box's one /NR/rdonlyres/ thumbnail read MCMS at full confidence and trumped Tridion's 80 (a 2011-2013 MCMS era between Tridion)", "should_not": ["Microsoft Content Management Server"]},
       {"site": "http://www.cipd.co.uk/", "date": "20110429234731", "added": "2026-11-18", "reason": "the same page two weeks after the move to Tridion, read MCMS from the News box thumbnail", "should_not": ["Microsoft Content Management Server"]},
-      {"site": "http://www.lbhf.gov.uk/", "date": "20060308054853", "added": "2026-12-12", "matched": ["a[tcmuri]"], "reason": "Tridion's dynamic links carry their item's tcmuri attribute (tcmuri=\"tcm:21-35087\"): read Classic ASP between Tridion readings (sus uklga 2026-12-12; user 2026-12-12)"}
+      {"site": "http://www.lbhf.gov.uk/", "date": "20060308054853", "added": "2026-12-12", "matched": ["a[tcmuri]"], "reason": "Tridion's dynamic links carry their item's tcmuri attribute (tcmuri=\"tcm:21-35087\"): read Classic ASP between Tridion readings (sus uklga 2026-12-12; user 2026-12-12)"},
+      {"site": "http://www.stalbans.gov.uk/", "date": "20130119032357", "added": "2026-12-14", "matched": ["[data-large^='tcm:']"], "reason": "the carousel's images carry their Tridion item ids (data-large=\"tcm:15-29971\"), the page no _tcm image names: it read Microsoft ASP.NET from 2013-01 to 2020-01, between Tridion readings (sus uklga 2026-12-13; user 2026-12-14)"},
+      {"site": "http://www.derbyshire.gov.uk/", "date": "20050911005509", "added": "2026-12-14", "matched": ["meta:id"], "reason": "Tridion's published page metadata: <meta name=\"ID\" content=\"tcm:2-794-64\"> (the page's own item), with Version, Creation/Revision Date and the Creator/Revisor Windows accounts; derbyshire also reads Tridion by tcmuri links and _tcm images (user 2026-12-14)"}
     ]
   },
   "Seal Subscriptions": {
@@ -12257,12 +12265,22 @@
       "SQ_SYSTEM_SESSION": "",
       "dxp-sessionid": ""
     },
-    "dom": [
-      "link[rel='stylesheet'][href*='/__data/assets/']",
-      "link[rel='stylesheet'][href*='/_designs/']",
-      "link[href*='/dxp-includes/']",
-      "input[name='queries_all_query']"
-    ],
+    "dom": {
+      "link[rel='stylesheet'][href*='/__data/assets/']": {
+        "attributes": {
+          "href": "^(?:(?:https?:)?//{host})?/__data/assets/"
+        }
+      },
+      "link[rel='stylesheet'][href*='/_designs/']": {
+        "exists": ""
+      },
+      "link[href*='/dxp-includes/']": {
+        "exists": ""
+      },
+      "input[name='queries_all_query']": {
+        "exists": ""
+      }
+    },
     "headers": {
       "X-Powered-By": "Squiz Matrix"
     },
@@ -12292,11 +12310,12 @@
     "_tests": [
       {"site": "https://www.hinfra.health.nsw.gov.au/", "date": "20230601065029", "added": "2026-11-27", "redo_when": "site", "should_not": ["Squiz Matrix"], "trumped": ["Squiz Matrix{80} by Kentico CMS"], "reason": "a Kentico page (CMSPages, __VIEWSTATE, App_Themes) whose head still links the old Squiz site's favicon, /__data/assets/file/0007/242737/favicon.ico (rel=shortcut icon; a 404 by 2022): hinfra was Squiz Matrix about 2011-18. The /__data/assets/ image path reads Squiz at 80 and Kentico at 100 trumps it; detection reports the trumped CMS so the sus list shows it"},
       {"site": "http://www.rcnfoundation.org.uk/", "date": "20190803110056", "added": "2026-11-27", "redo_when": "sus", "matched": ["cookie:SQ_SYSTEM_SESSION"], "reason": "Matrix's session cookie SQ_SYSTEM_SESSION (76 url-list pages on 10 sites, every one read Squiz Matrix, 2026-11-27)"},
-      {"site": "https://www.riverside.org.uk/", "date": "20261126073551", "added": "2026-11-27", "redo_when": "sus", "matched": ["cookie:dxp-sessionid"], "reason": "Squiz DXP's session cookie dxp-sessionid, Matrix hosted by Squiz (58 url-list pages on 5 sites, all read Squiz Matrix)"},
+      {"site": "https://www.riverside.org.uk/", "date": "20261119093529", "added": "2026-11-27", "redo_when": "sus", "matched": ["cookie:dxp-sessionid"], "reason": "Squiz DXP's session cookie dxp-sessionid, Matrix hosted by Squiz (58 url-list pages on 5 sites, all read Squiz Matrix) - re-pinned from 20261126073551: a live read (url list archived=False), never an archive capture; the archive answered the nearest (2026-12-14)"},
       {"site": "http://www.shipleys.com/", "date": "20130810024125", "added": "2026-11-27", "redo_when": "sus", "matched": ["link[rel='stylesheet'][href*='/_designs/']->exists"], "reason": "Matrix design files under /_designs/<design>/, here its stylesheets (30 url-list pages on 4 sites, all read Squiz Matrix)"},
       {"site": "http://www.thersa.org/", "date": "20150127195135", "added": "2026-11-27", "redo_when": "sus", "matched": ["scriptSrc: /_designs/"], "reason": "a Matrix design's script, /_designs/main-site-2011-design-update/scripts/dynamic-content.js/_nocache"},
       {"site": "http://www.westminster-abbey.org/", "date": "20160829201714", "added": "2026-11-27", "redo_when": "sus", "matched": ["scriptSrc: /__lib/js/"], "reason": "Matrix's system library /__lib/js/general.js; westminster-abbey's 2011-14 captures were Squiz by /__data/assets/ images alone"},
-      {"site": "https://www.cardiff.ac.uk/", "date": "20251125201714", "added": "2026-11-27", "redo_when": "sus", "matched": ["link[href*='/dxp-includes/']"], "reason": "Squiz DXP's own stylesheet /dxp-includes/<hash>/dxp.css (on CloudFront); cardiff's 2018-26 captures were Squiz by 23-30 /__data/assets/ images alone"}
+      {"site": "https://www.cardiff.ac.uk/", "date": "20251125201714", "added": "2026-11-27", "redo_when": "sus", "matched": ["link[href*='/dxp-includes/']"], "reason": "Squiz DXP's own stylesheet /dxp-includes/<hash>/dxp.css (on CloudFront); cardiff's 2018-26 captures were Squiz by 23-30 /__data/assets/ images alone"},
+      {"site": "https://www.northlanarkshire.gov.uk/", "date": "20200726234622", "added": "2026-12-14", "should_not": ["Squiz Matrix"], "reason": "a GOSS iCM home page (generator GOSS iCM, GOSS footer link) loading one stylesheet from the council's separate Squiz site, digital.northlanarkshire.gov.uk/__data/assets/css_file/...: read GOSS iCM/Squiz Matrix 2019-20 (sus uklga 2026-12-13; user 2026-12-14)"}
     ]
   },
   "Sqwiz": {
