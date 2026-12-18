@@ -4177,7 +4177,9 @@
         "exists": "\\;confidence:50"
       },
       "link[href*='/sites/default/themes/'], link[href*='/sites/all/themes/'], link[href*='/sites/default/modules/'], link[href*='/sites/all/modules/'], style[href*='/sites/default/themes/'], style[href*='/sites/all/themes/'], style[href*='/sites/default/modules/'], style[href*='/sites/all/modules/']": {
-        "exists": ""
+        "attributes": {
+          "href": "^(?:(?:https?:)?//(?:{domain}|[\\w.-]+\\.(?:cloudfront\\.net|akamaihd\\.net|akamaized\\.net|fastly\\.net|fastly\\.com|azureedge\\.net|b-cdn\\.net))(?::\\d+)?)?(?:/[^?#\"]*?)?/sites/(?:all|default)/(?:themes|modules)/"
+        }
       }
     },
     "headers": {
@@ -4211,6 +4213,8 @@
       "DrupalGlobals"
     ],
     "_tests": [
+      {"site": "https://www.reading.gov.uk/", "date": "20220404082137", "added": "2026-12-18", "should_not": ["Drupal"], "reason": "a Nuxt front end embedding the Care Quality Commission's widget, whose stylesheets come from CQC's own Drupal site (https://www.cqc.org.uk/sites/all/modules/custom/cqc_widget/cleanslate.css): read Drupal/Nuxt.js between Nuxt.js readings (sus uklga 2026-12-17). Another organisation's /sites/ path is not the site's Drupal: it counts relative, on the site's own domain, or on a CDN host (user 2026-12-18)"},
+      {"site": "http://www.virgin.com/unite", "date": "20130921021207", "added": "2026-12-18", "matched": ["link[href*='/sites/default/themes/']"], "reason": "Drupal's theme stylesheet on the site's CDN, //d29oh3iuywbwy0.cloudfront.net/sites/all/themes/virgin/assets/css/virgin.css: a CDN host still counts (user 2026-12-18)"},
       {"site": "https://www.eden.gov.uk/", "date": "20240423111230", "added": "2026-12-16", "should_not": ["Drupal"], "reason": "the former Eden council's Umbraco site (its /media/<id>/...?anchor=center&mode=crop images, DependencyHandler.axd bundles) carrying a header and footer copied from Westmorland and Furness's LocalGov Drupal site, whose data-drupal-selector and data-drupal-link-system-path attributes read Drupal: one CMS serves the content (user 2026-12-16). Those attributes are a weak sign at 50, and Umbraco's surer reading trumps them"},
       {"site": "http://www.oneyoungworld.com/", "date": "20150820154749", "added": "2026-12-16", "matched": ["imgSrc: /(?:sites|assets)/"], "reason": "a multisite folder named for its domain, /sites/oneyoungworld.com/files/styles/<style>/public/...?itok=: the image-style rule took only letters, digits and _ in the folder name, so the page read PHP (sus gaps 2026-12-16; user 2026-12-16)"}
     ],
