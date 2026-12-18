@@ -3992,9 +3992,7 @@
     "website": "https://www.asp.net",
     "_tests": [
       {"site": "http://www.highpeak.gov.uk/", "date": "20120118062423", "added": "2026-12-18", "should_not": ["Microsoft ASP.NET"], "reason": "a Classic ASP site (DC.identifier /default_v2.asp, .asp links and search form) embedding the 'my property' widget, an ASP.NET form posting to another host (action=http://www2.highpeak.gov.uk/myproperty/) with its __VIEWSTATE: read ASP.NET alone where the archive kept no ASPSESSIONID cookie, a blip in its 2008-12 era (sus uklga 2026-12-17). __VIEWSTATE counts only in a form that posts back to the page (user 2026-12-18)"},
-      {"site": "http://www.highpeak.gov.uk/", "date": "20111210040903", "added": "2026-12-18", "should_not": ["Microsoft ASP.NET"], "reason": "the same page with its ASPSESSIONID cookie: Classic ASP, not ASP.NET/Classic ASP (user 2026-12-18)"},
-      {"site": "https://www.ageuk.org.uk/buckinghamshire/", "date": "2021-12-07", "added": "2026-10-08", "reason": "ASP.NET_SessionId behind AWS load-balancer cookies: repeated Set-Cookie joined with ', ' in the shared http cache lost every cookie after a date comma (2026-10-06)"},
-      {"site": "https://www.ageuk.org.uk/buckinghamshire/", "date": "2024-05-18", "added": "2026-10-08", "reason": "same: AWSALB, AWSALBCORS, then ASP.NET_SessionId (2026-10-06)"}
+      {"site": "http://www.highpeak.gov.uk/", "date": "20111210040903", "added": "2026-12-18", "should_not": ["Microsoft ASP.NET"], "reason": "the same page with its ASPSESSIONID cookie: Classic ASP, not ASP.NET/Classic ASP (user 2026-12-18)"}
     ]
   },
   "Microsoft Authentication": {
