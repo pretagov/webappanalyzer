@@ -7547,6 +7547,9 @@
       "^/?fileadmin/\\;confidence:50"
     ],
     "dom": {
+      "p": {
+        "text": "\\b(?-i:postVarSet)\\b"
+      },
       "link[rel='stylesheet'][href^='/fileadmin/'],link[rel='stylesheet'][href^='fileadmin/']": {
         "exists": "\\;confidence:50"
       },
@@ -7582,6 +7585,7 @@
       "fe_typo_user": ""
     },
     "_tests": [
+      {"site": "http://www.blaenau-gwent.gov.uk/index.asp", "date": "20160823042043", "added": "2026-12-18", "matched": ["p->text"], "reason": "RealURL's own 404 ('Reason: Segment \"index.asp\" was not a keyword for a postVarSet as expected on page with id=1'): postVarSet is RealURL's term and RealURL is TYPO3's extension, so the page is TYPO3's. It read Microsoft Classic ASP/Generic Error Page between OpenText and TYPO3 (sus uklga 2026-12-17)"},
       {"site": "http://a19.sylaba.pl/", "date": "20050722092944", "added": "2026-11-06", "redo_when": "site", "reason": "Images under fileadmin/, TYPO3's upload folder, and nothing else: read Apache HTTP Server/Adobe Flash."},
       {"site": "http://www.holyoake.com:80/", "date": "20110713053908", "added": "2026-11-06", "redo_when": "site", "reason": "Its generator spells it 'Typo 3.3 CMS', with no fe_typo_user cookie in this capture: read PHP."}
     ]
