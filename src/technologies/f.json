@@ -5221,7 +5221,14 @@
       "ProgId": "^FrontPage\\.",
       "generator": "Microsoft FrontPage(?:\\s((?:Express )?[\\d.]+))?\\;version:\\1"
     },
-    "website": "https://office.microsoft.com/frontpage"
+    "website": "https://office.microsoft.com/frontpage",
+    "dom": {
+      "table[id^='AutoNumber'][style*='border-collapse'], table[id^='AutoNumber'][bordercolor='#111111']": ""
+    },
+    "_tests": [
+      {"site": "http://www.highland.gov.uk/", "date": "20050727011739", "added": "2026-12-18", "reason": "a FrontPage 2002/2003 'Insert Table' table, id=\"AutoNumber1\" with style=\"border-collapse: collapse\": the page keeps no generator meta and read nothing between two FrontPage readings (FrontPage->''->FrontPage, sus uklga 2026-12-17); the capture before it has the same table and FrontPage 5.0's generator (user 2026-12-18: find more markers)", "matched": ["table[id^='AutoNumber']"]},
+      {"site": "http://www.eastdevon.gov.uk/", "date": "20031027150701", "added": "2026-12-18", "reason": "a FrontPage 'Insert Table' table, id=\"AutoNumber1\" bordercolor=\"#111111\": read Microsoft Classic ASP between two DreamWeaver readings (sus uklga 2026-12-17); the page was edited in FrontPage (user 2026-12-18: find more markers)", "matched": ["table[id^='AutoNumber']"]}
+    ]
   },
   "Frontstream": {
     "cats": [

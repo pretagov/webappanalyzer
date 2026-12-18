@@ -3889,7 +3889,8 @@
       "<!-- #BeginTemplate\\s\"[\\d_\\w/]+\\.dwt",
       "<!-- #BeginEditable\\s\"[\\d_\\w/]+",
       "dwt.php",
-      "template=\"/Templates/main\\.dwt\\.asp\""
+      "template=\"/Templates/main\\.dwt\\.asp\"",
+      "<!--\\s*#BeginLibraryItem\\s+\"[^\"]*\\.lbi\""
     ],
     "icon": "DreamWeaver.png",
     "js": {
@@ -3902,8 +3903,12 @@
     },
     "website": "https://www.adobe.com/products/dreamweaver.html",
     "dom": {
-      "[onmouseover*='MM_swapImage'], [onmouseout*='MM_swapImgRestore'], a[onmouseover*='MM_swapImage'], div[id^='Layer'][style^='position:absolute']": ""
-    }
+      "[onmouseover*='MM_swapImage'], [onmouseout*='MM_swapImgRestore'], a[onmouseover*='MM_swapImage'], div[id^='Layer'][style^='position:absolute']": "",
+      "[onmouseover*='P7_'], [onload*='P7_'], [onclick*='P7_']": ""
+    },
+    "_tests": [
+      {"site": "http://www.erewash.gov.uk/", "date": "20030410003311", "added": "2026-12-18", "reason": "a Dreamweaver library item, <!-- #BeginLibraryItem \"/Library/menus.lbi\" -->, and handlers calling Project Seven's Dreamweaver extension (onMouseOver=\"P7_autoLayers(...)\", its functions in scripts/scripts.js): read Microsoft Classic ASP between two DreamWeaver readings (sus uklga 2026-12-17; user 2026-12-18: find more markers)", "matched": ["html: <!--\\s*#BeginLibraryItem", "[onmouseover*='P7_']"]}
+    ]
   },
   "DressOn": {
     "cats": [
